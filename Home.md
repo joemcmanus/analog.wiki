@@ -2,6 +2,8 @@ The Intel Galileo is a great device for tinkering with the IoT. After tinkering 
 
 This imports the MRAA library and converts the reading to volts. As a sanity check it also reads the files in /sys/bus/iio/devices/iio:device0/in_voltage 
 
+Usage: analog.py pinNumber 
+
 This example shows reading 3.3v output from the Arduino style headers back to A0. 
 
     root@galileo:~# ./analog.py 0
