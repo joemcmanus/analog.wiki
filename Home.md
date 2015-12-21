@@ -5,15 +5,16 @@ This imports the MRAA library and converts the reading to volts. As a sanity che
 If you have a TMP36 temperature sensor you can pass --temperature in on the command line to display the calculated temperature. 
 
     root@galileo:~# ./analog.py 1 --temperature
-+----------------------------+---------------------+
-|         Data Type          |        Value        |
-+----------------------------+---------------------+
-|      Raw MRAA Reading      |         568         |
-|     MRAA Voltage Calc      |        0.6935       |
-|  sys/bus/iio Raw Reading   |         568         |
-|     /sys/bus/iio scale     |        1.2207       |
-| sys/bus/iio MV calculated  |        693.0        |
-|          Celsius           |        19.35        |
-|         Fahrenheit         |        66.84        |
-|            Time            | 2015/12/21 07:02:44 |
-+----------------------------+---------------------+
+    +----------------------------+---------------------+
+    |         Data Type          |        Value        |
+    +----------------------------+---------------------+
+    |      Raw MRAA Reading      |         568         |
+    |     MRAA Voltage Calc      |        0.6935       |
+    |  sys/bus/iio Raw Reading   |         568         |
+    |     /sys/bus/iio scale     |        1.2207       |
+    | sys/bus/iio MV calculated  |        693.0        |
+    |          Celsius           |        19.35        |
+    |         Fahrenheit         |        66.84        |
+    |            Time            | 2015/12/21 07:02:44 |
+    +----------------------------+---------------------+
+
