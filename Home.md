@@ -1,0 +1,19 @@
+The Intel Galileo is a great device for tinkering with the IoT. After tinkering with it for a bit I was unable to find a working example of reading an analog sensor with the linux side of the Galileo. 
+
+This imports the MRAA library and converts the reading to volts. As a sanity check it also reads the files in /sys/bus/iio/devices/iio:device0/in_voltage 
+
+If you have a TMP36 temperature sensor you can pass --temperature in on the command line to display the calculated temperature. 
+
+    root@galileo:~# ./analog.py 1 --temperature
++----------------------------+---------------------+
+|         Data Type          |        Value        |
++----------------------------+---------------------+
+|      Raw MRAA Reading      |         568         |
+|     MRAA Voltage Calc      |        0.6935       |
+|  sys/bus/iio Raw Reading   |         568         |
+|     /sys/bus/iio scale     |        1.2207       |
+| sys/bus/iio MV calculated  |        693.0        |
+|          Celsius           |        19.35        |
+|         Fahrenheit         |        66.84        |
+|            Time            | 2015/12/21 07:02:44 |
++----------------------------+---------------------+
