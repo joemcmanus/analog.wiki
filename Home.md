@@ -2,7 +2,19 @@ The Intel Galileo is a great device for tinkering with the IoT. After tinkering 
 
 This imports the MRAA library and converts the reading to volts. As a sanity check it also reads the files in /sys/bus/iio/devices/iio:device0/in_voltage 
 
-Usage: analog.py pinNumber 
+    usage: analog.py [-h] [--temperature] [--count COUNT] [--version] pinNumber
+ 
+    Analog Pin Value Reader for Galileo
+
+    positional arguments:
+       pinNumber      Specify the analog pin number, i.e. 0-5
+
+    optional arguments:
+      -h, --help     show this help message and exit
+      --temperature  Print a temperature value for TMP36
+      --count COUNT  Number of times to execute, default infinity
+      --version      show program's version number and exit
+
 
 This example shows reading 3.3v output from the Arduino style headers back to A0. 
 
