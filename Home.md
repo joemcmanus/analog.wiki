@@ -14,6 +14,7 @@ This imports the MRAA library and converts the reading to volts. As a sanity che
       --temperature  Print a temperature value for TMP36
       --count COUNT  Number of times to execute, default infinity
       --delay DELAY  Number of seconds to wait between readings, default 10
+      --quiet        Quiet display, show only the voltage of the analog pin
       --version      show program's version number and exit
 
 
@@ -63,3 +64,7 @@ To run it 5 times on A0 with a delay of 1 second and show the temperature.
     |         Fahrenheit        |        66.84        |
     |            Time           | 2016/01/05 04:47:31 |
     +---------------------------+---------------------+
+
+To only display the voltage of A1 and exit. 
+    root@galileo2:~# ./analog.py 1 --quiet --count=1
+    0.694
