@@ -28,7 +28,6 @@ This example shows reading 3.3v output from the Arduino style headers back to A0
     |  sys/bus/iio Raw Reading  |         580         |
     |     /sys/bus/iio scale    |        1.2207       |
     | sys/bus/iio Voltage Calc  |        0.708        |
-    |          Celsius          |        19.35        |
     |            Time           | 2015/12/21 06:38:18 |
     +---------------------------+---------------------+
 
