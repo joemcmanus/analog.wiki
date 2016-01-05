@@ -13,6 +13,7 @@ This imports the MRAA library and converts the reading to volts. As a sanity che
       -h, --help     show this help message and exit
       --temperature  Print a temperature value for TMP36
       --count COUNT  Number of times to execute, default infinity
+      --delay DELAY  Number of seconds to wait between readings, default 10
       --version      show program's version number and exit
 
 
