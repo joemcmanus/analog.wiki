@@ -20,30 +20,31 @@ This imports the MRAA library and converts the reading to volts. As a sanity che
 This example shows reading 3.3v output from the Arduino style headers back to A0. 
 
     root@galileo:~# ./analog.py 0
-    +----------------------------+---------------------+
-    |         Data Type          |        Value        |
-    +----------------------------+---------------------+
-    |      Raw MRAA Reading      |         2764        |
-    |     MRAA Voltage Calc      |        3.3748       |
-    |  sys/bus/iio Raw Reading   |         2764        |
-    |     /sys/bus/iio scale     |        1.2207       |
-    | sys/bus/iio MV calculated  |        3374.0       |
-    |            Time            | 2015/12/21 06:38:18 |
-    +----------------------------+---------------------+
+    +---------------------------+---------------------+
+    |         Data Type         |        Value        |
+    +---------------------------+---------------------+
+    |      Raw MRAA Reading     |         568         |
+    |     MRAA Voltage Calc     |        0.694        |
+    |  sys/bus/iio Raw Reading  |         580         |
+    |     /sys/bus/iio scale    |        1.2207       |
+    | sys/bus/iio Voltage Calc  |        0.708        |
+    |          Celsius          |        19.35        |
+    |            Time           | 2015/12/21 06:38:18 |
+    +---------------------------+---------------------+
 
 If you have a TMP36 temperature sensor you can pass --temperature in on the command line to display the calculated temperature. 
 
     root@galileo:~# ./analog.py 1 --temperature
-    +----------------------------+---------------------+
-    |         Data Type          |        Value        |
-    +----------------------------+---------------------+
-    |      Raw MRAA Reading      |         568         |
-    |     MRAA Voltage Calc      |        0.6935       |
-    |  sys/bus/iio Raw Reading   |         568         |
-    |     /sys/bus/iio scale     |        1.2207       |
-    | sys/bus/iio MV calculated  |        693.0        |
-    |          Celsius           |        19.35        |
-    |         Fahrenheit         |        66.84        |
-    |            Time            | 2015/12/21 07:02:44 |
-    +----------------------------+---------------------+
+    +---------------------------+---------------------+
+    |         Data Type         |        Value        |
+    +---------------------------+---------------------+
+    |      Raw MRAA Reading     |         568         |
+    |     MRAA Voltage Calc     |        0.694        |
+    |  sys/bus/iio Raw Reading  |         568         |
+    |     /sys/bus/iio scale    |        1.2207       |
+    | sys/bus/iio Voltage Calc  |        0.693        |
+    |          Celsius          |        19.35        |
+    |         Fahrenheit        |        66.84        |
+    |            Time           | 2016/01/05 04:42:11 |
+    +---------------------------+---------------------+
 
