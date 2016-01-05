@@ -66,5 +66,6 @@ To run it 5 times on A0 with a delay of 1 second and show the temperature.
     +---------------------------+---------------------+
 
 To only display the voltage of A1 and exit. 
+
     root@galileo2:~# ./analog.py 1 --quiet --count=1
     0.694
