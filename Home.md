@@ -47,3 +47,18 @@ If you have a TMP36 temperature sensor you can pass --temperature in on the comm
     |            Time           | 2016/01/05 04:42:11 |
     +---------------------------+---------------------+
 
+To run it 5 times on A0 with a delay of 1 second and show the temperature. 
+    root@galileo2:~# ./analog.py 0 --count 5 --delay 1  --temperature 
+    Pull up resister set to hi, attempting to change.
+    +---------------------------+---------------------+
+    |         Data Type         |        Value        |
+    +---------------------------+---------------------+
+    |      Raw MRAA Reading     |         568         |
+    |     MRAA Voltage Calc     |        0.694        |
+    |  sys/bus/iio Raw Reading  |         580         |
+    |     /sys/bus/iio scale    |        1.2207       |
+    | sys/bus/iio Voltage Calc  |        0.708        |
+    |          Celsius          |        19.35        |
+    |         Fahrenheit        |        66.84        |
+    |            Time           | 2016/01/05 04:47:31 |
+    +---------------------------+---------------------+
