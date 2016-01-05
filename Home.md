@@ -47,7 +47,8 @@ If you have a TMP36 temperature sensor you can pass --temperature in on the comm
     |            Time           | 2016/01/05 04:42:11 |
     +---------------------------+---------------------+
 
-To run it 5 times on A0 with a delay of 1 second and show the temperature. 
+To run it 5 times on A0 with a delay of 1 second and show the temperature.
+ 
     root@galileo2:~# ./analog.py 0 --count 5 --delay 1  --temperature 
     Pull up resister set to hi, attempting to change.
     +---------------------------+---------------------+
